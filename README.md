@@ -35,7 +35,7 @@ Use PowerShell or Command Prompt rather than Git Bash.
 | Driver (Kekeh) | 076123456 | driver123 |
 | Driver (Taxi) | 077234567 | driver123 |
 | Driver (Private Vehicle) | 078345678 | driver123 |
-| Administrator | admin | admin123 |
+| Administrator | admin | admin123 | 
 
 ## How the code is organised
 
